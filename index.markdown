@@ -11,6 +11,7 @@ Currently I am working at [Valeo.AI](https://valeoai.github.io/) as a Research E
 * * *
 ## Updates
 
+- December '26: New pre-print: [Reins: Agentic Autonomous Driving](https://valeoai.github.io/Reins/)
 - November '26: New pre-print in collaboration with Social Chaos Labs: [Beyond Infraction Scores: Failure-Boundary Profiles for Closed-Loop Evaluation of Driving and Robot Navigation Agents](https://arxiv.org/abs/2611.06453)
 - September '26: [REPA-G (Test-Time Conditioning with Representation-Aligned Visual Features)](https://arxiv.org/abs/2602.03753) was accepted to [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/148903)
 - June '26: New pre-print: [Test-Time Trajectory Optimization for Autonomous Driving](https://arxiv.org/abs/2606.07170)
@@ -37,6 +38,9 @@ Currently I am working at [Valeo.AI](https://valeoai.github.io/) as a Research E
 - **R3DPA: Leveraging 3D Representation Alignment and RGB Pretrained Priors for LiDAR Scene Generation**  
   N. Sereyjol-Garros, **E. Kirby**, V. Besnier, N. Samet  
   *ICRA 2026* · [arXiv](https://arxiv.org/abs/2601.07692)
+- **Reins: Agentic Autonomous Driving**  
+  **E. Kirby\***, E. Ramzi\*, É. Zablocki, M. Wysoczańska, A. Cardiel, A. Bursuc, A. Boulch (\*equal contribution)  
+  *arXiv preprint, 2026* · [arXiv](https://arxiv.org/abs/2612.22840) · [project](https://valeoai.github.io/Reins/) · [code](https://github.com/valeoai/Reins)
 - **Test-Time Trajectory Optimization for Autonomous Driving**  
   Y. Xu, É. Zablocki, Y. Yin, E. Ramzi, **E. Kirby**, A. Boulch, M. Cord  
   *arXiv preprint, 2026* · [arXiv](https://arxiv.org/abs/2606.07170)
